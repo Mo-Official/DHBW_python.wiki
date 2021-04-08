@@ -21,6 +21,18 @@ Mobs: https://opengameart.org/content/open-gunner-expansion-pack-1
 
 World: https://opengameart.org/content/2d-sci-fi-platformer-tileset-16x16
 
-I haven't looked into sound effects or the Spaceshooter assets yet.
+Here are some sound effects that I like for the game: 
+
+Intro: https://opengameart.org/content/a-start-to-space
+
+Outro: https://opengameart.org/content/death-is-just-another-path
+
+Space Background: https://opengameart.org/content/drifting-through-the-nebula-ambient
+
+Background-platformer: https://opengameart.org/content/blackmist-ii
+
+Space-shooter-Background: https://opengameart.org/content/raining-bits
+
+
 
 
