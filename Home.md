@@ -33,6 +33,8 @@ Background-platformer: https://opengameart.org/content/blackmist-ii
 
 Space-shooter-Background: https://opengameart.org/content/raining-bits
 
+Sound-effects: https://opengameart.org/content/512-sound-effects-8-bit-style
+
 
 
 
